@@ -3,6 +3,12 @@
 All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/) and this project adheres to semantic versioning.
 
+## [1.0.1] - 2026-12-18
+
+### Changed
+- Updated frontend dependencies: `@tanstack/react-query`, axios, react-router-dom 7.x, TypeScript 7.x, Vite 8.x, `@types/react`.
+- Bumped backend and runtime package versions to 1.0.1 (dependency maintenance).
+
 ## [1.0.0] - 2026-09-16
 
 Initial open-source release.
