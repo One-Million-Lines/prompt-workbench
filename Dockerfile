@@ -3,8 +3,8 @@
 # ---- Stage 1: build the React frontend ----
 FROM node:20-slim AS frontend
 WORKDIR /frontend
-COPY frontend/package.json frontend/package-lock.json* ./
-RUN npm install
+COPY frontend/package.json frontend/package-lock.json ./
+RUN npm ci --include=dev
 COPY frontend/ ./
 RUN npm run build
 

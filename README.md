@@ -111,7 +111,7 @@ prompt-workbench serve --data-dir ./data     # start the API + scheduler
 
 ```bash
 cd frontend
-npm install
+npm ci --include=dev
 npm run dev        # dev server with API proxy to http://127.0.0.1:8765
 npm run build      # production build; copy dist/ into backend/src/prompt_workbench/static/
 ```

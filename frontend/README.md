@@ -21,7 +21,7 @@ observability inbox, and settings, all talking to the backend REST API under
 ## Development
 
 ```bash
-npm install
+npm ci --include=dev
 npm run dev
 ```
 
