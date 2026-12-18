@@ -3,6 +3,11 @@
 All notable changes to this project are documented here. The format is based on
 [Keep a Changelog](https://keepachangelog.com/) and this project adheres to semantic versioning.
 
+## [1.0.2] - 2026-12-18
+
+### Fixed
+- Use locked frontend installs and ignore generated build caches.
+
 ## [1.0.1] - 2026-12-18
 
 ### Changed

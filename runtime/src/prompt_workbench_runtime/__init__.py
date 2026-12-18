@@ -13,7 +13,7 @@ from .bundle import Bundle, BundleError
 from .canonical import canonical_json, content_digest
 from .renderer import RenderedRequest, TemplateError, render_prompt, render_string
 
-__version__ = "1.0.0"
+__version__ = "1.0.2"
 
 __all__ = [
     "Bundle",

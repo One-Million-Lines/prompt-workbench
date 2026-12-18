@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "prompt-workbench-runtime"
-version = "1.0.1"
+version = "1.0.2"
 description = "Portable, dependency-light loader and renderer for Prompt Workbench release bundles."
 readme = "README.md"
 requires-python = ">=3.11"

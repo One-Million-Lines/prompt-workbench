@@ -42,7 +42,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
     app = FastAPI(
         title="Prompt Workbench",
-        version="1.0.0",
+        version="1.0.2",
         description="Local, open-source prompt management, versioning, evaluation and publishing.",
         lifespan=lifespan,
     )
